@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-05T04:34:48.437Z",
+  "jitterStorm": {
+    "scenario": "40% Out-of-Order Jitter (+3.4s)",
+    "eventsIngested": 200,
+    "groundTruthVolumeUsd": 10000,
+    "eventTimeCompletenessPct": 100,
+    "processingTimeCompletenessPct": 81,
+    "luaRetractions": 7,
+    "stragglersSideRouted": 0,
+    "p50IngestMs": 2.68,
+    "p95IngestMs": 7.38,
+    "p99IngestMs": 12.44
+  },
+  "stragglerFlood": {
+    "scenario": "20% Extreme Stragglers (+6.5s)",
+    "eventsIngested": 160,
+    "groundTruthVolumeUsd": 8000,
+    "eventTimeCompletenessPct": 97.5,
+    "processingTimeCompletenessPct": 78.8,
+    "luaRetractions": 16,
+    "stragglersSideRouted": 4,
+    "p50IngestMs": 2.3,
+    "p95IngestMs": 3.47,
+    "p99IngestMs": 4.55
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sluice",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:proxy": "npm run dev --workspace=@sluice/proxy",
+    "dev:web": "npm run dev --workspace=@sluice/web",
+    "build": "npm run build --workspace=@sluice/web",
+    "start": "npm run start --workspace=@sluice/proxy",
+    "typecheck": "npm run typecheck --workspace=@sluice/proxy && npm run typecheck --workspace=@sluice/web",
+    "test": "npm run test --workspace=@sluice/proxy",
+    "benchmark": "node --import tsx experiments/run-benchmark.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
